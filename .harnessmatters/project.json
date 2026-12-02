@@ -2,23 +2,23 @@
   "schema": "harnessmatters.project/v1",
   "product": "HarnessMatters",
   "project_key": "Merlin-John-RW-java-hr-management",
-  "workspace_id": "31837b07-da6f-41e9-9458-dadcd4b8eadd",
+  "workspace_id": "1d1c4254-c6e1-4008-9b25-85a47506e7b2",
   "workspace": {
-    "id": "31837b07-da6f-41e9-9458-dadcd4b8eadd",
-    "name": "Client-Demo",
-    "label": "Client-Demo"
+    "id": "1d1c4254-c6e1-4008-9b25-85a47506e7b2",
+    "name": "RW_HRMS_HM",
+    "label": "RW_HRMS_HM"
   },
   "associations": [],
-  "connector_id": "251609b9-6414-49bb-af75-74f9ed430ae8",
+  "connector_id": "6e3ee2aa-2b2f-4906-ac1a-e674252f0b14",
   "repo": {
     "host": "github.com",
     "full_name": "Merlin-John-RW/java-hr-management",
     "default_branch": "main"
   },
-  "elevated_at": "2026-12-02T12:57:56.604216+00:00",
+  "elevated_at": "2026-12-02T14:01:14.429443+00:00",
   "signature_class": "hm",
   "context_ref": {
     "pack_id": "",
-    "content_hash": "eee1814b60989217"
+    "content_hash": "48ca1e6c30f7c025"
   }
 }
